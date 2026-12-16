@@ -1,0 +1,44 @@
+[
+  {
+    "capability": "Public marketing pages and shared navigation",
+    "source": "https://kendesigners.com/ and its sitemap",
+    "outcome": "Rebuild the main studio, services, achievements, journal, contact, and product pages in this project",
+    "status": "in_progress",
+    "next_action": "Implement and verify the main routes and responsive navigation"
+  },
+  {
+    "capability": "Project and article catalogues",
+    "source": "https://kendesigners.com/work/ and https://kendesigners.com/articles/",
+    "outcome": "Recreate browsable catalogues with the reference project's real titles, summaries, dates, and imagery",
+    "status": "in_progress",
+    "next_action": "Build catalogue and detail routes from the inspected content"
+  },
+  {
+    "capability": "Hero video and brand imagery",
+    "source": "Public media URLs on kendesigners.com",
+    "outcome": "Reuse the reference site's own visual assets with responsive loading behavior",
+    "status": "in_progress",
+    "next_action": "Match media treatments and verify loading"
+  },
+  {
+    "capability": "WhatsApp enquiries",
+    "source": "Reference links to wa.me/254758958928",
+    "outcome": "Preserve the original WhatsApp number and contextual enquiry messages",
+    "status": "in_progress",
+    "next_action": "Wire every primary enquiry action to WhatsApp"
+  },
+  {
+    "capability": "BONGA Windows download and GitHub links",
+    "source": "https://kendesigners.com/bonga/",
+    "outcome": "Preserve the external download and source-code destinations",
+    "status": "pending",
+    "next_action": "Build the BONGA page and verify its external links"
+  },
+  {
+    "capability": "Metadata, legal links, and social sharing",
+    "source": "Reference sitemap and page metadata conventions",
+    "outcome": "Give each recreated route specific metadata and preserve legal navigation",
+    "status": "pending",
+    "next_action": "Add route metadata, legal pages, favicon, and sitemap"
+  }
+]
